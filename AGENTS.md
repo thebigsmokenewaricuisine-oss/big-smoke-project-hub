@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All site copy, navigation, dish data and image imports live in `src/content/site.ts`; section components only render it. Why: copy and placeholder imagery will be replaced with confirmed content and must change in one place.
+- Page sections live in `src/components/site/`, one component per section, composed in `src/routes/index.tsx`. Why: keeps the one-page site easy to reorder and extend.
+- Colours and fonts are tokens in `src/styles.css` (`brand`, `brand-deep`, `charcoal`, `charcoal-soft`, `ink`, `paper`, `mist`, `--font-*`); components never hard-code colours. Why: the brand guideline palette must stay centralised.
+- Small text on `brand` fields uses `ink`, never `paper`; `paper` on `brand` is for large display type only. Why: white on the brand orange-red is 3.95:1, below the 4.5:1 needed for body text.
+- The logo is the typographic `Wordmark` component and `public/favicon.svg` is a placeholder monogram. Why: official logo files are not in the project yet; swap both together when they arrive.

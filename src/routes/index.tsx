@@ -1,23 +1,62 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+import { Gallery } from "@/components/site/Gallery";
+import { Hero } from "@/components/site/Hero";
+import { Location } from "@/components/site/Location";
+import { MenuShowcase } from "@/components/site/MenuShowcase";
+import { SiteFooter } from "@/components/site/SiteFooter";
+import { SiteHeader } from "@/components/site/SiteHeader";
+import { Story } from "@/components/site/Story";
+
+const title = "The Big Smoke Newari Cuisine — Thamel, Kathmandu";
+const description =
+  "Fire, flavour and heritage. Newari cuisine in Thamel, Kathmandu, at the front premises of Purple Haze Rock Bar.";
+
+// No og:image here: the hero is a bundled placeholder, so hosting supplies the share image.
 export const Route = createFileRoute("/")({
   component: Index,
+  head: () => ({
+    meta: [
+      { title },
+      { name: "description", content: description },
+      { property: "og:title", content: title },
+      { property: "og:description", content: description },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "/" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [{ rel: "canonical", href: "/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Restaurant",
+          name: "The Big Smoke Newari Cuisine",
+          servesCuisine: "Newari",
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Kathmandu",
+            addressCountry: "NP",
+          },
+        }),
+      },
+    ],
+  }),
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <>
+      <SiteHeader />
+      <main id="main">
+        <Hero />
+        <Story />
+        <MenuShowcase />
+        <Gallery />
+        <Location />
+      </main>
+      <SiteFooter />
+    </>
   );
 }
