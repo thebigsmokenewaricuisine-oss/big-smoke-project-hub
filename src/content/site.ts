@@ -18,6 +18,7 @@ export const brand = {
 
 export const navigation = [
   { label: "Story", href: "/#story" },
+  { label: "Our menu", href: "/menu" },
   { label: "Gallery", href: "/#gallery" },
   { label: "Find us", href: "/#location" },
 ] as const;
