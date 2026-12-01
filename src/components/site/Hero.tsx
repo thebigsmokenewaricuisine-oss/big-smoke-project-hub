@@ -1,6 +1,6 @@
-import { ArrowDown } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
-import { dishes, hero } from "@/content/site";
+import { hero } from "@/content/site";
 
 import { CtaLink } from "./primitives";
 
@@ -20,15 +20,15 @@ export function Hero() {
             {hero.intro}
           </p>
           <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
-            <CtaLink href={hero.cta.href} className="group min-h-14 px-9 text-base">
-              {hero.cta.label}
-              <ArrowDown
+            <CtaLink href="/menu" className="group min-h-14 px-9 text-base">
+              Our menu
+              <ArrowUpRight
                 aria-hidden="true"
-                className="size-4 transition-transform duration-300 group-hover:translate-y-1 motion-reduce:transition-none"
+                className="size-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 motion-reduce:transition-none"
               />
             </CtaLink>
-            <CtaLink href={hero.secondary.href} tone="ghost" className="text-base">
-              {hero.secondary.label}
+            <CtaLink href="#story" tone="ghost" className="text-base">
+              Read our story
             </CtaLink>
           </div>
         </div>
@@ -47,19 +47,6 @@ export function Hero() {
             className="relative aspect-4/5 w-full rounded-t-[999px] object-cover shadow-deep"
           />
         </div>
-      </div>
-
-      <div className="bg-charcoal">
-        <ul
-          aria-label="On the menu"
-          className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-6 gap-y-2 px-5 py-5 font-display text-lg italic sm:justify-between sm:px-8 sm:text-xl"
-        >
-          {dishes.map((dish) => (
-            <li key={dish.id} className="flex items-center gap-6">
-              {dish.name}
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   );
