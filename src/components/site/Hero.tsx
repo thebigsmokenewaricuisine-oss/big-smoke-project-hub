@@ -19,16 +19,13 @@ export function Hero() {
           <p className="mt-8 max-w-xl text-lg leading-relaxed font-medium text-ink sm:text-xl">
             {hero.intro}
           </p>
-          <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
-            <CtaLink href="/menu" className="group min-h-14 px-9 text-base">
+          <div className="mt-10 flex justify-center">
+            <CtaLink href="/menu" className="group min-h-16 px-12 text-lg">
               Our menu
               <ArrowUpRight
                 aria-hidden="true"
-                className="size-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 motion-reduce:transition-none"
+                className="size-5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 motion-reduce:transition-none"
               />
-            </CtaLink>
-            <CtaLink href="#story" tone="ghost" className="text-base">
-              Read our story
             </CtaLink>
           </div>
         </div>
