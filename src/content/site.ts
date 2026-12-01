@@ -5,9 +5,6 @@
  */
 import heroImage from "@/assets/hero-newari-spread.jpg";
 import storyImage from "@/assets/story-kitchen-fire.jpg";
-import spicesImage from "@/assets/gallery-spices.jpg";
-import embersImage from "@/assets/gallery-embers.jpg";
-import sharedTableImage from "@/assets/gallery-shared-table.jpg";
 
 export const brand = {
   name: "The Big Smoke",
@@ -19,7 +16,6 @@ export const brand = {
 export const navigation = [
   { label: "Story", href: "/#story" },
   { label: "Our menu", href: "/menu" },
-  { label: "Gallery", href: "/#gallery" },
   { label: "Find us", href: "/#location" },
 ] as const;
 
@@ -46,17 +42,6 @@ export const story = {
   ],
   image: storyImage,
   imageAlt: "Illustrative photo of dough being shaped beside a wood fire",
-} as const;
-
-export const gallery = {
-  eyebrow: "Gallery",
-  heading: "Smoke, spice & shared plates.",
-  note: "Illustrative imagery, not photographs of the restaurant.",
-  images: [
-    { src: spicesImage, alt: "Illustrative photo of spices in brass bowls" },
-    { src: embersImage, alt: "Illustrative photo of a grill over glowing embers" },
-    { src: sharedTableImage, alt: "Illustrative photo of a shared table of brass plates" },
-  ],
 } as const;
 
 export const location = {
