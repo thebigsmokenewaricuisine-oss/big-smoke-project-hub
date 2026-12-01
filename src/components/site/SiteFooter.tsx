@@ -34,9 +34,9 @@ export function SiteFooter() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Visit The Big Smoke Newari Cuisine on Instagram"
-                className="inline-flex w-fit items-center gap-2 rounded-full border border-paper/25 px-5 py-3 text-sm font-semibold transition-colors hover:border-brand hover:text-brand"
+                className="inline-flex w-fit items-center gap-3 rounded-full border border-paper/25 px-6 py-4 text-base font-semibold transition-colors hover:border-brand hover:text-brand"
               >
-                <Instagram aria-hidden="true" className="size-4" />
+                <Instagram aria-hidden="true" className="size-6" />
                 Instagram
               </a>
               <a
@@ -44,9 +44,9 @@ export function SiteFooter() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Visit The Big Smoke Newari Cuisine on Facebook"
-                className="inline-flex w-fit items-center gap-2 rounded-full border border-paper/25 px-5 py-3 text-sm font-semibold transition-colors hover:border-brand hover:text-brand"
+                className="inline-flex w-fit items-center gap-3 rounded-full border border-paper/25 px-6 py-4 text-base font-semibold transition-colors hover:border-brand hover:text-brand"
               >
-                <Facebook aria-hidden="true" className="size-4" />
+                <Facebook aria-hidden="true" className="size-6" />
                 Facebook
               </a>
             </div>
