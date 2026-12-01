@@ -13,7 +13,6 @@ export const brand = {
 } as const;
 
 export const navigation = [
-  { label: "Our menu", href: "/menu" },
   { label: "Find us", href: "/#location" },
 ] as const;
 
