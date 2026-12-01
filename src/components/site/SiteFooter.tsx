@@ -6,6 +6,9 @@ import { Wordmark } from "./Wordmark";
 
 const instagramUrl = "https://www.instagram.com/tbsnewaricuisine/";
 const facebookUrl = "https://www.facebook.com/share/1MQ8RFLrTu/?mibextid=wwXIfr";
+const supportPhone = "+977 9869217263";
+const supportTelUrl = "tel:+9779869217263";
+const supportWhatsAppUrl = "https://wa.me/9779869217263";
 
 export function SiteFooter() {
   return (
@@ -28,6 +31,19 @@ export function SiteFooter() {
               ))}
             </ul>
           </nav>
+
+          <div className="flex flex-col items-center gap-3">
+            <h2 className="font-display text-xl font-semibold">Personal help &amp; support</h2>
+            <p className="text-sm text-mist">Call or WhatsApp us at {supportPhone}</p>
+            <div className="flex flex-wrap justify-center gap-3">
+              <a href={supportTelUrl} className="rounded-full border border-paper/25 px-5 py-3 text-sm font-semibold transition-colors hover:border-brand hover:text-brand">
+                Call support
+              </a>
+              <a href={supportWhatsAppUrl} target="_blank" rel="noreferrer" className="rounded-full border border-paper/25 px-5 py-3 text-sm font-semibold transition-colors hover:border-brand hover:text-brand">
+                WhatsApp support
+              </a>
+            </div>
+          </div>
 
           <div className="flex flex-col items-center gap-4">
             <h2 className="font-display text-xl font-semibold">Explore us</h2>
