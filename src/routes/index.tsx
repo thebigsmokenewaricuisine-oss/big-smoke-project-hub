@@ -4,7 +4,6 @@ import { Hero } from "@/components/site/Hero";
 import { Location } from "@/components/site/Location";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { SiteHeader } from "@/components/site/SiteHeader";
-import { Story } from "@/components/site/Story";
 
 const title = "The Big Smoke Newari Cuisine — Thamel, Kathmandu";
 const description =
@@ -48,7 +47,6 @@ function Index() {
       <SiteHeader />
       <main id="main">
         <Hero />
-        <Story />
         <Location />
       </main>
       <SiteFooter />
