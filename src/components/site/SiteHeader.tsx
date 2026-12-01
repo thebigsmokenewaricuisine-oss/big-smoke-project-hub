@@ -3,7 +3,6 @@ import { useEffect, useState } from "react";
 
 import { navigation } from "@/content/site";
 
-import { CtaLink } from "./primitives";
 import { Wordmark } from "./Wordmark";
 
 export function SiteHeader() {
@@ -45,25 +44,20 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-3">
-          <CtaLink href="/menu" tone="paper" className="hidden min-h-11 px-6 sm:inline-flex">
-            Our menu
-          </CtaLink>
-          <button
-            type="button"
-            className="inline-flex size-11 items-center justify-center rounded-full border border-paper/30 md:hidden"
-            aria-expanded={open}
-            aria-controls="mobile-nav"
-            aria-label={open ? "Close navigation" : "Open navigation"}
-            onClick={() => setOpen((value) => !value)}
-          >
-            {open ? (
-              <X aria-hidden="true" className="size-5" />
-            ) : (
-              <Menu aria-hidden="true" className="size-5" />
-            )}
-          </button>
-        </div>
+        <button
+          type="button"
+          className="inline-flex size-11 items-center justify-center rounded-full border border-paper/30 md:hidden"
+          aria-expanded={open}
+          aria-controls="mobile-nav"
+          aria-label={open ? "Close navigation" : "Open navigation"}
+          onClick={() => setOpen((value) => !value)}
+        >
+          {open ? (
+            <X aria-hidden="true" className="size-5" />
+          ) : (
+            <Menu aria-hidden="true" className="size-5" />
+          )}
+        </button>
       </div>
 
       <nav
@@ -85,9 +79,6 @@ export function SiteHeader() {
             </li>
           ))}
         </ul>
-        <CtaLink href="/menu" tone="paper" className="mt-6 w-full" onClick={() => setOpen(false)}>
-          Our menu
-        </CtaLink>
       </nav>
     </header>
   );
