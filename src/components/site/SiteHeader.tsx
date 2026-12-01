@@ -46,8 +46,8 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <CtaLink href="#menu" tone="paper" className="hidden min-h-11 px-6 sm:inline-flex">
-            View the menu
+          <CtaLink href="/menu" tone="paper" className="hidden min-h-11 px-6 sm:inline-flex">
+            Our menu
           </CtaLink>
           <button
             type="button"
@@ -85,8 +85,8 @@ export function SiteHeader() {
             </li>
           ))}
         </ul>
-        <CtaLink href="#menu" tone="paper" className="mt-6 w-full" onClick={() => setOpen(false)}>
-          View the menu
+        <CtaLink href="/menu" tone="paper" className="mt-6 w-full" onClick={() => setOpen(false)}>
+          Our menu
         </CtaLink>
       </nav>
     </header>
