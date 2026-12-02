@@ -4,13 +4,40 @@ import { brand } from "@/content/site";
 import { cn } from "@/lib/utils";
 
 /**
- * Typographic placeholder for the official logo. Replace the inner markup with the
- * official logo image once the brand files are in the project.
+ * The restaurant's name mark. With `logo` it shows the official primary logo (light
+ * backgrounds only) beside the descriptor; without it, the name set in type.
  * Pass href="/" to link to the homepage; any other href is a plain in-page anchor.
  */
-export function Wordmark({ className, href = "#top" }: { className?: string; href?: string }) {
-  const classes = cn("inline-flex flex-col leading-none", className);
-  const content = (
+export function Wordmark({
+  className,
+  href = "#top",
+  logo = false,
+}: {
+  className?: string;
+  href?: string;
+  logo?: boolean;
+}) {
+  const classes = cn(
+    logo ? "inline-flex items-center gap-4" : "inline-flex flex-col leading-none",
+    className,
+  );
+  const content = logo ? (
+    <>
+      <img
+        src={brand.logo.src}
+        alt={brand.fullName}
+        width={brand.logo.width}
+        height={brand.logo.height}
+        className="h-12 w-auto shrink-0"
+      />
+      <span
+        aria-hidden="true"
+        className="hidden border-l border-border pl-4 text-[0.6875rem] leading-relaxed font-semibold tracking-[0.26em] uppercase sm:block"
+      >
+        {brand.descriptor}
+      </span>
+    </>
+  ) : (
     <>
       <span className="font-display text-2xl font-bold tracking-tight">{brand.name}</span>
       <span className="mt-1.5 text-[0.6875rem] font-semibold tracking-[0.26em] uppercase">

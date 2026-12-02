@@ -3,12 +3,15 @@
  * Restaurant menu items and prices are intentionally empty until the owner supplies the
  * confirmed menu. Do not publish sample dishes, placeholder prices or invented contact details.
  */
+import logoAsset from "@/assets/big-smoke-logo.png.asset.json";
 import heroImage from "@/assets/hero-newari-spread.jpg";
 
 export const brand = {
   name: "The Big Smoke",
   fullName: "The Big Smoke Newari Cuisine",
   descriptor: "Newari Cuisine · Thamel",
+  /** Official primary logo (colour symbol, black lettering): light backgrounds only. */
+  logo: { src: logoAsset.url, width: 800, height: 292 },
   footerLine: "The Big Smoke · Purple Haze, Thamel · Kathmandu",
 } as const;
 

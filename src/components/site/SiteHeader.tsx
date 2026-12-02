@@ -18,15 +18,15 @@ export function SiteHeader() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 bg-charcoal text-paper">
+    <header className="sticky top-0 z-50 border-b border-border bg-paper text-charcoal">
       <a
         href="#main"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-full focus:bg-paper focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-charcoal"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-full focus:bg-charcoal focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-paper"
       >
         Skip to content
       </a>
       <div className="mx-auto flex h-18 max-w-7xl items-center justify-between gap-6 px-5 sm:px-8">
-        <Wordmark href="/" />
+        <Wordmark href="/" logo />
 
         <nav aria-label="Main" className="hidden items-center gap-9 md:flex">
           {navigation.map((item) => (
@@ -46,7 +46,7 @@ export function SiteHeader() {
 
         <button
           type="button"
-          className="inline-flex size-11 items-center justify-center rounded-full border border-paper/30 md:hidden"
+          className="inline-flex size-11 items-center justify-center rounded-full border border-charcoal/30 md:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           aria-label={open ? "Close navigation" : "Open navigation"}
@@ -64,11 +64,11 @@ export function SiteHeader() {
         id="mobile-nav"
         aria-label="Mobile"
         hidden={!open}
-        className="border-t border-paper/15 px-5 pt-2 pb-6 md:hidden"
+        className="border-t border-border px-5 pt-2 pb-6 md:hidden"
       >
         <ul>
           {navigation.map((item) => (
-            <li key={item.href} className="border-b border-paper/15">
+            <li key={item.href} className="border-b border-border">
               <a
                 href={item.href}
                 onClick={() => setOpen(false)}
