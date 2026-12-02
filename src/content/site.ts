@@ -18,6 +18,7 @@ export const navigation = [
 
 export const hero = {
   eyebrow: "A taste of heritage",
+  tagline: "Okhaldhunga's Taste",
   intro:
     "Newari cooking from the Kathmandu Valley, served in the heart of Thamel. Smoke from the grill, bold spice and plates made for sharing.",
   image: heroImage,
@@ -34,5 +35,39 @@ export const location = {
     { label: "Neighbourhood", value: "Thamel" },
     { label: "Landmark", value: "Purple Haze Rock Bar" },
     { label: "City", value: "Kathmandu, Nepal" },
+  ],
+} as const;
+
+/**
+ * Only facts already confirmed elsewhere in this file. Opening hours, reservations,
+ * ordering and contact details are not confirmed, so no answer may state them.
+ */
+export const faq = {
+  eyebrow: "Good to know",
+  heading: "Frequently asked questions",
+  items: [
+    {
+      question: "Where are you located?",
+      answer:
+        "The Big Smoke Newari Cuisine is at the front premises of Purple Haze Rock Bar in Thamel, Kathmandu, Nepal.",
+    },
+    {
+      question: "How do I find you?",
+      answer:
+        "We are in the heart of Thamel. Look for Purple Haze Rock Bar and you will find us at its front premises.",
+    },
+    {
+      question: "What kind of food do you serve?",
+      answer: "We serve Newari cuisine from the Kathmandu Valley.",
+    },
+    {
+      question: "Do you have a menu?",
+      answer: "Our menu is being finalised and will be shared soon.",
+    },
+    {
+      question: "What are your opening hours, and can I reserve or order?",
+      answer:
+        "For opening hours, reservations and ordering, please check back soon or contact us directly.",
+    },
   ],
 } as const;

@@ -16,7 +16,11 @@ export function Hero() {
           <h1 className="mt-8 font-display text-[clamp(3.25rem,9.5vw,7.5rem)] leading-[0.95] font-extrabold tracking-tight text-balance">
             Fire, flavour <span className="font-medium italic">&amp;&nbsp;heritage.</span>
           </h1>
-          <p className="mt-8 max-w-xl text-lg leading-relaxed font-medium text-ink sm:text-xl">
+          <p className="mt-7 flex items-center gap-4 font-display text-2xl font-semibold text-ink italic sm:text-3xl">
+            <span aria-hidden="true" className="h-px w-10 shrink-0 bg-ink" />
+            {hero.tagline}
+          </p>
+          <p className="mt-6 max-w-xl text-lg leading-relaxed font-medium text-ink sm:text-xl">
             {hero.intro}
           </p>
           <div className="mt-10 flex justify-center">
