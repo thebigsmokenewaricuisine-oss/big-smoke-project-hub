@@ -34,9 +34,9 @@ export function Location() {
               aria-hidden="true"
               className="absolute inset-0 translate-x-3 translate-y-3 rounded-3xl bg-charcoal sm:translate-x-5 sm:translate-y-5"
             />
-            <div className="relative rounded-3xl bg-paper p-7 text-charcoal shadow-deep sm:p-10">
+            <div className="relative rounded-3xl bg-card p-7 text-card-foreground shadow-deep sm:p-10">
               <div className="flex items-start gap-5">
-                <span className="inline-flex size-12 shrink-0 items-center justify-center rounded-full bg-charcoal text-paper">
+                <span className="inline-flex size-12 shrink-0 items-center justify-center rounded-full bg-charcoal text-paper dark:bg-brand dark:text-ink">
                   <MapPin aria-hidden="true" className="size-5" />
                 </span>
                 <address className="min-w-0 not-italic">

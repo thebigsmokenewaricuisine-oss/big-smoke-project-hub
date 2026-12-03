@@ -18,7 +18,7 @@ function MenuPage() {
   return (
     <>
       <SiteHeader />
-      <main className="min-h-[70vh] bg-paper text-charcoal">
+      <main className="min-h-[70vh] bg-background text-foreground">
         <section className="mx-auto max-w-5xl px-5 py-20 text-center sm:px-8 lg:py-28">
           <p className="text-xs font-semibold tracking-[0.28em] text-brand uppercase">The Big Smoke · Thamel</p>
           <h1 className="mt-5 font-display text-5xl font-bold sm:text-7xl">Our Menu</h1>
@@ -41,12 +41,12 @@ function MenuPage() {
                 <span className="font-semibold">Total</span>
                 <span className="font-semibold">Rs. 0</span>
               </div>
-              <button type="button" disabled className="mt-5 w-full cursor-not-allowed rounded-full bg-charcoal px-6 py-3 text-sm font-semibold text-paper opacity-50">
+              <button type="button" disabled className="mt-5 w-full cursor-not-allowed rounded-full bg-charcoal px-6 py-3 text-sm font-semibold text-paper opacity-50 dark:bg-brand dark:text-ink">
                 WhatsApp order — available when menu is added
               </button>
             </div>
           </div>
-          <Link to="/" className="mt-9 inline-flex items-center gap-2 text-sm font-semibold text-charcoal hover:text-brand">
+          <Link to="/" className="mt-9 inline-flex items-center gap-2 text-sm font-semibold text-foreground hover:text-brand-deep">
             <ArrowLeft className="size-4" aria-hidden="true" /> Back to home
           </Link>
         </section>

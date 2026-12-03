@@ -12,6 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { followSystemTheme, themeBootScript } from "../lib/theme";
 
 function NotFoundComponent() {
   return (
@@ -82,10 +83,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "The Big Smoke Newari Cuisine — Thamel, Kathmandu" },
-      { name: "description", content: "Newari cuisine in Thamel, Kathmandu, at the front premises of Purple Haze Rock Bar." },
+      {
+        name: "description",
+        content:
+          "Newari cuisine in Thamel, Kathmandu, at the front premises of Purple Haze Rock Bar.",
+      },
       { name: "author", content: "The Big Smoke Newari Cuisine" },
       { property: "og:title", content: "The Big Smoke Newari Cuisine" },
-      { property: "og:description", content: "Newari cuisine in Thamel, Kathmandu, at the front premises of Purple Haze Rock Bar." },
+      {
+        property: "og:description",
+        content:
+          "Newari cuisine in Thamel, Kathmandu, at the front premises of Purple Haze Rock Bar.",
+      },
       { property: "og:site_name", content: "The Big Smoke Newari Cuisine" },
       { name: "theme-color", content: "#EF3B25" },
       { property: "og:type", content: "website" },
@@ -113,8 +122,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        {/* Sets the light/dark class before first paint, so there is no flash of the wrong mode. */}
+        <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
         <HeadContent />
       </head>
       <body>
@@ -127,6 +138,7 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  useEffect(() => followSystemTheme(), []);
 
   return (
     <QueryClientProvider client={queryClient}>
