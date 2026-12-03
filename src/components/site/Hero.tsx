@@ -42,8 +42,8 @@ export function Hero() {
           <img
             src={hero.image}
             alt={hero.imageAlt}
-            width={1280}
-            height={1600}
+            width={1152}
+            height={1440}
             fetchPriority="high"
             className="relative aspect-4/5 w-full rounded-t-[999px] object-cover shadow-deep"
           />

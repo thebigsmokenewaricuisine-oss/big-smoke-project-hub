@@ -25,7 +25,7 @@ export const hero = {
   intro:
     "Newari cooking from the Kathmandu Valley, served in the heart of Thamel. Smoke from the grill, bold spice and plates made for sharing.",
   image: heroImage,
-  imageAlt: "Illustrative photo of a Newari spread on brass plates",
+  imageAlt: "Illustrative photo of a Newari spread served on leaf plates",
 } as const;
 
 export const location = {
@@ -48,6 +48,8 @@ export const location = {
 export const faq = {
   eyebrow: "Good to know",
   heading: "Frequently asked questions",
+  /** Label of the button that opens the questions; they are not shown on the page itself. */
+  buttonLabel: "Frequently asked questions",
   items: [
     {
       question: "Where are you located?",
