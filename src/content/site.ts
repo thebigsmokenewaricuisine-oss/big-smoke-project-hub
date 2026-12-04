@@ -33,6 +33,9 @@ export const promo = {
   name: "THE BIG SMOKE NEWARI CUISINE",
   headline: "A new taste of tradition is coming to Thamel.",
   place: "📍Purple Haze Eating Street, Thamel, Kathmandu.",
+  /** Google Maps search for the exact landmark the owner named; opens from the place line. */
+  placeMapUrl:
+    "https://www.google.com/maps/search/?api=1&query=Purple%20Haze%20Rock%20Bar%2C%20Paryatan%20Marg%2C%20Thamel%2C%20Kathmandu",
   line: "Stay hungry. Stay curious. The smoke is rising.",
   signoff: "Newari hits different.",
 } as const;

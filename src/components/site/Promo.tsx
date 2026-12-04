@@ -17,8 +17,16 @@ export function Promo() {
         >
           {promo.headline}
         </h2>
-        <p className="mt-8 rounded-full border border-paper/25 px-6 py-3 text-sm font-semibold sm:text-base">
-          {promo.place}
+        <p className="mt-8">
+          <a
+            href={promo.placeMapUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${promo.place} Opens Google Maps in a new tab`}
+            className="inline-flex min-h-12 items-center rounded-full border border-paper/25 px-6 py-3 text-sm font-semibold transition-colors duration-300 hover:border-brand hover:text-brand sm:text-base motion-reduce:transition-none"
+          >
+            {promo.place}
+          </a>
         </p>
         <p className="mt-8 text-lg leading-relaxed font-medium text-mist sm:text-xl">
           {promo.line}
