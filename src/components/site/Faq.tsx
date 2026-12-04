@@ -16,11 +16,13 @@ import {
 } from "@/components/ui/dialog";
 import { faq } from "@/content/site";
 
+import { ReviewButton } from "./ReviewButton";
+
 /** The questions stay off the page: a button opens them in a pop-up. */
 export function Faq() {
   return (
     <section id="faq" aria-label={faq.heading} className="scroll-mt-18 bg-background text-foreground">
-      <div className="mx-auto flex max-w-7xl justify-center px-5 py-14 sm:px-8 lg:py-16">
+      <div className="mx-auto flex max-w-7xl flex-wrap items-start justify-center gap-4 px-5 py-14 sm:px-8 lg:py-16">
         <Dialog>
           <DialogTrigger asChild>
             <button
@@ -54,6 +56,7 @@ export function Faq() {
             </Accordion>
           </DialogContent>
         </Dialog>
+        <ReviewButton />
       </div>
     </section>
   );

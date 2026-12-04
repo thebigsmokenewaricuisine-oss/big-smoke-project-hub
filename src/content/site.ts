@@ -28,6 +28,26 @@ export const hero = {
   imageAlt: "Illustrative photo of a Newari spread served on leaf plates",
 } as const;
 
+/** Launch slogan. Wording and punctuation are the owner's: do not edit. */
+export const promo = {
+  name: "THE BIG SMOKE NEWARI CUISINE",
+  headline: "A new taste of tradition is coming to Thamel.",
+  place: "📍Purple Haze Eating Street, Thamel, Kathmandu.",
+  line: "Stay hungry. Stay curious. The smoke is rising.",
+  signoff: "Newari hits different.",
+} as const;
+
+/**
+ * Google review button. Paste the official Google review link (starting with https://)
+ * into `url` to switch the button on. While it is empty the button stays visible but
+ * does not go anywhere. Never put a guessed or generic Google address here.
+ */
+export const googleReview: { label: string; url: string; pendingNotice: string } = {
+  label: "Leave us a Google Review",
+  url: "",
+  pendingNotice: "Our Google review page is coming soon.",
+};
+
 export const location = {
   eyebrow: "Find us",
   heading: "Find us in Thamel.",

@@ -3,7 +3,6 @@ import { useEffect, useState } from "react";
 
 import { navigation } from "@/content/site";
 
-import { ThemeToggle } from "./ThemeToggle";
 import { Wordmark } from "./Wordmark";
 
 export function SiteHeader() {
@@ -45,8 +44,6 @@ export function SiteHeader() {
               </a>
             ))}
           </nav>
-
-          <ThemeToggle />
 
           <button
             type="button"

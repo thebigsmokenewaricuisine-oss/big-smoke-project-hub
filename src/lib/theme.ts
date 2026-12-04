@@ -28,23 +28,7 @@ function apply(theme: Theme) {
   document.documentElement.classList.toggle("dark", theme === "dark");
 }
 
-export function currentTheme(): Theme {
-  return document.documentElement.classList.contains("dark") ? "dark" : "light";
-}
-
-/** Switches mode and remembers the choice on this device. */
-export function toggleTheme(): Theme {
-  const next: Theme = currentTheme() === "dark" ? "light" : "dark";
-  apply(next);
-  try {
-    window.localStorage.setItem(THEME_STORAGE_KEY, next);
-  } catch {
-    /* storage blocked: the choice lasts for this page only */
-  }
-  return next;
-}
-
-/** Until the visitor chooses, keep following system changes. Returns a cleanup. */
+/** Keeps following system changes (a choice saved earlier still wins). Returns a cleanup. */
 export function followSystemTheme(): () => void {
   const media = window.matchMedia(SYSTEM_DARK);
   const sync = () => apply(resolveTheme(readSaved(), media.matches));
