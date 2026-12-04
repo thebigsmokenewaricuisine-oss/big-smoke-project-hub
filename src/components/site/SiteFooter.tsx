@@ -39,7 +39,7 @@ export function SiteFooter() {
             <p className="text-sm text-mist">Call or WhatsApp us at {supportPhone}</p>
             <p className="text-sm text-mist">
               Email us for support, suggestions or complaints at{" "}
-              <a href={supportEmailUrl} className="font-semibold break-all text-paper underline decoration-paper/40 underline-offset-4 transition-colors hover:text-brand">
+              <a href={supportEmailUrl} className="block font-semibold break-words text-paper underline sm:inline decoration-paper/40 underline-offset-4 transition-colors hover:text-brand">
                 {supportEmail}
               </a>
             </p>
