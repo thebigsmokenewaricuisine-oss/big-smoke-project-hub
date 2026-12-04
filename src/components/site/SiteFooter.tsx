@@ -9,6 +9,8 @@ const facebookUrl = "https://www.facebook.com/share/1MQ8RFLrTu/?mibextid=wwXIfr"
 const supportPhone = "+977 9869217263";
 const supportTelUrl = "tel:+9779869217263";
 const supportWhatsAppUrl = "https://wa.me/9779869217263";
+const supportEmail = "thebigsmokenewaricuisine@gmail.com";
+const supportEmailUrl = `mailto:${supportEmail}`;
 
 export function SiteFooter() {
   return (
@@ -35,12 +37,21 @@ export function SiteFooter() {
           <div className="flex flex-col items-center gap-3">
             <h2 className="font-display text-xl font-semibold">Personal help &amp; support</h2>
             <p className="text-sm text-mist">Call or WhatsApp us at {supportPhone}</p>
+            <p className="text-sm text-mist">
+              Email us for support, suggestions or complaints at{" "}
+              <a href={supportEmailUrl} className="font-semibold break-all text-paper underline decoration-paper/40 underline-offset-4 transition-colors hover:text-brand">
+                {supportEmail}
+              </a>
+            </p>
             <div className="flex flex-wrap justify-center gap-3">
               <a href={supportTelUrl} className="rounded-full border border-paper/25 px-5 py-3 text-sm font-semibold transition-colors hover:border-brand hover:text-brand">
                 Call support
               </a>
               <a href={supportWhatsAppUrl} target="_blank" rel="noreferrer" className="rounded-full border border-paper/25 px-5 py-3 text-sm font-semibold transition-colors hover:border-brand hover:text-brand">
                 WhatsApp support
+              </a>
+              <a href={supportEmailUrl} className="rounded-full border border-paper/25 px-5 py-3 text-sm font-semibold transition-colors hover:border-brand hover:text-brand">
+                Email us
               </a>
             </div>
           </div>
