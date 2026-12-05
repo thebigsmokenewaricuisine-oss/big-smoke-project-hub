@@ -36,7 +36,7 @@ export function Wordmark({
         aria-hidden="true"
         className="hidden border-l border-border pl-4 text-[0.6875rem] leading-relaxed font-semibold tracking-[0.26em] uppercase sm:block"
       >
-        {brand.descriptor}
+        {brand.headerDescriptor}
       </span>
     </>
   ) : (

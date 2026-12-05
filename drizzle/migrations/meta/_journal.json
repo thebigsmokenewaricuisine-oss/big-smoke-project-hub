@@ -1,5 +1,20 @@
 {
   "version": "7",
   "dialect": "postgresql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796483076773,
+      "tag": "0000_menu_admin_and_order_settings",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796483106158,
+      "tag": "0001_menu_photos_public_view",
+      "breakpoints": true
+    }
+  ]
 }

@@ -10,6 +10,8 @@ export const brand = {
   name: "The Big Smoke",
   fullName: "The Big Smoke Newari Cuisine",
   descriptor: "Newari Cuisine · Thamel",
+  /** Shown beside the logo in the header: the owner asked for "Thamel" to be left out there. */
+  headerDescriptor: "Newari Cuisine",
   /** Official primary logo (colour symbol, black lettering): light backgrounds only. */
   logo: { src: logoAsset.url, width: 800, height: 292 },
   footerLine: "The Big Smoke · Purple Haze, Thamel · Kathmandu",

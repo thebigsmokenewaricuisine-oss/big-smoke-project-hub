@@ -10,17 +10,12 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as AdminRouteImport } from './routes/admin'
 import { Route as MenuRouteImport } from './routes/menu'
+import { Route as ApiPublicMenuPhotoSplatRouteImport } from './routes/api/public/menu-photo/$'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminRoute = AdminRouteImport.update({
-  id: '/admin',
-  path: '/admin',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MenuRoute = MenuRouteImport.update({
@@ -28,35 +23,40 @@ const MenuRoute = MenuRouteImport.update({
   path: '/menu',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiPublicMenuPhotoSplatRoute = ApiPublicMenuPhotoSplatRouteImport.update({
+  id: '/api/public/menu-photo/$',
+  path: '/api/public/menu-photo/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/admin': typeof AdminRoute
   '/menu': typeof MenuRoute
+  '/api/public/menu-photo/$': typeof ApiPublicMenuPhotoSplatRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/admin': typeof AdminRoute
   '/menu': typeof MenuRoute
+  '/api/public/menu-photo/$': typeof ApiPublicMenuPhotoSplatRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/admin': typeof AdminRoute
   '/menu': typeof MenuRoute
+  '/api/public/menu-photo/$': typeof ApiPublicMenuPhotoSplatRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/admin' | '/menu'
+  fullPaths: '/' | '/menu' | '/api/public/menu-photo/$'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/admin' | '/menu'
-  id: '__root__' | '/' | '/admin' | '/menu'
+  to: '/' | '/menu' | '/api/public/menu-photo/$'
+  id: '__root__' | '/' | '/menu' | '/api/public/menu-photo/$'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  AdminRoute: typeof AdminRoute
   MenuRoute: typeof MenuRoute
+  ApiPublicMenuPhotoSplatRoute: typeof ApiPublicMenuPhotoSplatRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -68,13 +68,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/admin': {
-      id: '/admin'
-      path: '/admin'
-      fullPath: '/admin'
-      preLoaderRoute: typeof AdminRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/menu': {
       id: '/menu'
       path: '/menu'
@@ -82,13 +75,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MenuRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/public/menu-photo/$': {
+      id: '/api/public/menu-photo/$'
+      path: '/api/public/menu-photo/$'
+      fullPath: '/api/public/menu-photo/$'
+      preLoaderRoute: typeof ApiPublicMenuPhotoSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  AdminRoute: AdminRoute,
   MenuRoute: MenuRoute,
+  ApiPublicMenuPhotoSplatRoute: ApiPublicMenuPhotoSplatRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
